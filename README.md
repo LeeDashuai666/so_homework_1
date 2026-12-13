@@ -36,7 +36,7 @@ cd so_homework_1
 ./run.sh full                   # 完整实验
 ./run.sh functional             # 功能、安全和准入检查
 ./run.sh evidence               # 离线复算已保存数据，不重新计时
-./run.sh --output 新目录         # 指定输出目录
+./run.sh smoke --output ./output # 指定输出目录
 ./run.sh build --source --jobs 2 # 从固定源码构建镜像
 ```
 
